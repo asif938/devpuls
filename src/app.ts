@@ -24,7 +24,7 @@ app.get("/", (req: Request, res: Response) => {
   //res.send("Hello World!");
   res.status(200).json({
     success: true,
-    message: "DevPulse is running ....",
+    message: "DevPulse is running ..",
   });
 });
 

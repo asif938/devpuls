@@ -73,6 +73,10 @@ const getAllIssuesFromDB = async (
         values
     );
 
+    if (issuesResult.rows.length === 0) {
+        throw new Error("Issues not found");
+    }
+
     const issues = issuesResult.rows;
 
     const reporterIds = [
